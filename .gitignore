@@ -399,3 +399,10 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+.vs/
+Debug/
+Release/
+x64/
+x86/
+ipch/
+.vs/
